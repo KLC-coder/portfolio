@@ -2,3 +2,4 @@
 Portfolio-Website-main/node_modules/
 dist/
 .env
+Portfolio-Website-main/public/models/character.glb
